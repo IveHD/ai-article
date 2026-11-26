@@ -1,7 +1,8 @@
 # 工程
 
-[返回 Research 归档](../README.md) · [官网栏目](https://www.anthropic.com/engineering) · 29 篇
+[返回 Research 归档](../README.md) · [官网栏目](https://www.anthropic.com/engineering) · 30 篇
 
+- 2026-11-25 · [将 Messages API 迁移到 Rust](./migrating-api-to-rust.md)
 - 2026-11-13 · [如何构建可靠的安全评估](./building-strong-safety-evaluations.md)
 - 2026-11-06 · [智能体记忆的组成部分](./components-of-agent-memory.md)
 - 2026-10-13 · [Anthropic 如何重新设计版本控制系统](./redesigning-source-control.md)

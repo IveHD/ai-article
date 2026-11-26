@@ -1,7 +1,8 @@
 # 经济学
 
-[返回 Research 归档](../README.md) · [官网栏目](https://www.anthropic.com/research/team/economics) · 26 篇
+[返回 Research 归档](../README.md) · [官网栏目](https://www.anthropic.com/research/team/economics) · 27 篇
 
+- 2026-11-23 · [与 AI 共事](./working-with-ai.md)
 - 2026-11-05 · [AI 如何助力科学发现：研究人员怎样使用 Claude](./how-researchers-use-claude.md)
 - 2026-10-16 · [在 AI 前沿工作如何影响人们对未来的预期](./expectations-for-the-future.md)
 - 2026-10-16 · [Anthropic 的用工情况如何变化](./employment-at-anthropic.md)

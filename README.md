@@ -1,14 +1,14 @@
 # AI 文章目录
 
-收录 211 篇 Anthropic Research 文章。分类沿用官网，各分类内按发布日期从新到旧排列。跨分类文章在每个所属分类中均有入口。
+收录 213 篇 Anthropic Research 文章。分类沿用官网，各分类内按发布日期从新到旧排列。跨分类文章在每个所属分类中均有入口。
 
 [Anthropic 归档说明](anthropic/README.md)
 
 ## 分类导航
 
 - [对齐（Alignment）](#alignment) · 50 篇
-- [经济学（Economics）](#economics) · 26 篇
-- [工程（Engineering）](#engineering) · 29 篇
+- [经济学（Economics）](#economics) · 27 篇
+- [工程（Engineering）](#engineering) · 30 篇
 - [前沿红队（Frontier Red Team）](#frontier-red-team) · 29 篇
 - [可解释性（Interpretability）](#interpretability) · 35 篇
 - [社会影响（Societal Impacts）](#societal-impacts) · 25 篇
@@ -74,6 +74,7 @@
 
 ## 经济学（Economics）
 
+- 2026-11-23 · [与 AI 共事](anthropic/economics/working-with-ai.md) · Working with AI
 - 2026-11-05 · [AI 如何助力科学发现：研究人员怎样使用 Claude](anthropic/economics/how-researchers-use-claude.md) · AI for scientific discovery: How researchers use Claude
 - 2026-10-16 · [在 AI 前沿工作如何影响人们对未来的预期](anthropic/economics/expectations-for-the-future.md) · Working at the frontier shapes expectations for the future
 - 2026-10-16 · [Anthropic 的用工情况如何变化](anthropic/economics/employment-at-anthropic.md) · How employment is changing at Anthropic
@@ -105,6 +106,7 @@
 
 ## 工程（Engineering）
 
+- 2026-11-25 · [将 Messages API 迁移到 Rust](anthropic/engineering/migrating-api-to-rust.md) · Migrating our Messages API to Rust
 - 2026-11-13 · [如何构建可靠的安全评估](anthropic/engineering/building-strong-safety-evaluations.md) · Building strong safety evaluations
 - 2026-11-06 · [智能体记忆的组成部分](anthropic/engineering/components-of-agent-memory.md) · The components of agent memory
 - 2026-10-13 · [Anthropic 如何重新设计版本控制系统](anthropic/engineering/redesigning-source-control.md) · Redesigning source control at Anthropic
