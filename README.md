@@ -1,6 +1,6 @@
 # AI 文章目录
 
-收录 213 篇 Anthropic Research 文章。分类沿用官网，各分类内按发布日期从新到旧排列。跨分类文章在每个所属分类中均有入口。
+收录 216 篇 Anthropic Research 文章。分类沿用官网，各分类内按发布日期从新到旧排列。跨分类文章在每个所属分类中均有入口。
 
 [Anthropic 归档说明](anthropic/README.md)
 
@@ -11,9 +11,9 @@
 - [工程（Engineering）](#engineering) · 30 篇
 - [前沿红队（Frontier Red Team）](#frontier-red-team) · 29 篇
 - [可解释性（Interpretability）](#interpretability) · 35 篇
-- [社会影响（Societal Impacts）](#societal-impacts) · 25 篇
+- [社会影响（Societal Impacts）](#societal-impacts) · 26 篇
 - [科学（Science）](#science) · 19 篇
-- [官网未标注栏目](#uncategorized) · 2 篇
+- [官网未标注栏目](#uncategorized) · 4 篇
 
 <a name="alignment"></a>
 
@@ -215,6 +215,7 @@
 
 ## 社会影响（Societal Impacts）
 
+- 2026-12-02 · [幸福感与 AI 使用：对约 2,000 名 Claude 用户的研究（摘要）](anthropic/societal-impacts/wellbeing-ai-use.md) · Wellbeing and AI use: A study of 2,000 Claude users
 - 2026-09-29 · [你希望 AI 为你做什么？](anthropic/societal-impacts/your-thoughts-on-ai.md) · What do you want from AI?
 - 2026-08-26 · [支持独立研究者研究人们如何使用 Claude](anthropic/societal-impacts/enabling-independent-research.md) · Enabling independent research on how people use Claude
 - 2026-07-13 · [Claude 的价值观在不同模型和语言之间有何异同](anthropic/societal-impacts/claude-values-models-languages.md) · Claude’s values across models and languages
@@ -269,5 +270,7 @@
 
 ## 官网未标注栏目
 
+- 2026-12-04 · [衡量模型能力以调控前沿 AI 的发展节奏（摘要）](anthropic/uncategorized/measuring-capabilities-pacing-frontier.md) · Measuring model capabilities for pacing the frontier
+- 2026-12-03 · [回顾 2026 年美国中期选举（摘要）](anthropic/uncategorized/2026-midterms.md) · Looking back on the 2026 midterms
 - 2026-09-23 · [Claude 发现带有类似 CRISPR 重复序列的新型酶系统](anthropic/uncategorized/claude-discovers-novel-enzyme-system.md) · Claude discovers a novel enzyme system with CRISPR-like repeats
 - 2026-01-15 · [科学家如何用 Claude 加快研究与发现](anthropic/uncategorized/accelerating-scientific-research.md) · How scientists are using Claude to accelerate research and discovery
