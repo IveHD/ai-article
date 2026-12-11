@@ -1,7 +1,9 @@
 # 社会影响
 
-[返回 Research 归档](../README.md) · [官网栏目](https://www.anthropic.com/research/team/societal-impacts) · 26 篇
+[返回 Research 归档](../README.md) · [官网栏目](https://www.anthropic.com/research/team/societal-impacts) · 28 篇
 
+- 2026-12-10 · [你对 AI 的看法：2026 年（摘要）](./your-thoughts-on-ai-2026.md)
+- 2026-12-09 · [多智能体治理的政治经济学（摘要）](./multi-agent-governance.md)
 - 2026-12-02 · [幸福感与 AI 使用：对约 2,000 名 Claude 用户的研究（摘要）](./wellbeing-ai-use.md)
 - 2026-09-29 · [你希望 AI 为你做什么？](./your-thoughts-on-ai.md)
 - 2026-08-26 · [支持独立研究者研究人们如何使用 Claude](./enabling-independent-research.md)

@@ -1,7 +1,8 @@
 # 科学
 
-[返回 Research 归档](../README.md) · [官网栏目](https://www.anthropic.com/science) · 19 篇
+[返回 Research 归档](../README.md) · [官网栏目](https://www.anthropic.com/science) · 20 篇
 
+- 2026-12-08 · [藏在公开数据中的新矮行星候选体（摘要）](./new-dwarf-planet-hidden-in-public-data.md)
 - 2026-11-17 · [Claude 解决黑洞物理中的两个开放问题](./claude-black-hole-physics.md)
 - 2026-11-09 · [用现实中的电子产品设计任务测试 Claude](./claude-electronics-design.md)
 - 2026-11-06 · [教 AI 构建科学模型](./teaching-ai-to-build-scientific-models.md)

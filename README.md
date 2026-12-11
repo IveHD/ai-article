@@ -1,18 +1,18 @@
 # AI 文章目录
 
-收录 216 篇 Anthropic Research 文章。分类沿用官网，各分类内按发布日期从新到旧排列。跨分类文章在每个所属分类中均有入口。
+收录 221 篇 Anthropic Research 文章。分类沿用官网，各分类内按发布日期从新到旧排列。跨分类文章在每个所属分类中均有入口。
 
 [Anthropic 归档说明](anthropic/README.md)
 
 ## 分类导航
 
 - [对齐（Alignment）](#alignment) · 50 篇
-- [经济学（Economics）](#economics) · 27 篇
+- [经济学（Economics）](#economics) · 29 篇
 - [工程（Engineering）](#engineering) · 30 篇
 - [前沿红队（Frontier Red Team）](#frontier-red-team) · 29 篇
 - [可解释性（Interpretability）](#interpretability) · 35 篇
-- [社会影响（Societal Impacts）](#societal-impacts) · 26 篇
-- [科学（Science）](#science) · 19 篇
+- [社会影响（Societal Impacts）](#societal-impacts) · 28 篇
+- [科学（Science）](#science) · 20 篇
 - [官网未标注栏目](#uncategorized) · 4 篇
 
 <a name="alignment"></a>
@@ -74,6 +74,8 @@
 
 ## 经济学（Economics）
 
+- 2026-12-10 · [理解 AI 能力的加速增长（摘要）](anthropic/economics/acceleration-in-ai-capabilities.md) · Understanding the acceleration in AI capabilities
+- 2026-12-07 · [编程智能体能加快社会科学研究吗？（摘要）](anthropic/economics/social-science-rct.md) · Can coding agents accelerate social science?
 - 2026-11-23 · [与 AI 共事](anthropic/economics/working-with-ai.md) · Working with AI
 - 2026-11-05 · [AI 如何助力科学发现：研究人员怎样使用 Claude](anthropic/economics/how-researchers-use-claude.md) · AI for scientific discovery: How researchers use Claude
 - 2026-10-16 · [在 AI 前沿工作如何影响人们对未来的预期](anthropic/economics/expectations-for-the-future.md) · Working at the frontier shapes expectations for the future
@@ -215,6 +217,8 @@
 
 ## 社会影响（Societal Impacts）
 
+- 2026-12-10 · [你对 AI 的看法：2026 年（摘要）](anthropic/societal-impacts/your-thoughts-on-ai-2026.md) · Your thoughts on AI, 2026
+- 2026-12-09 · [多智能体治理的政治经济学（摘要）](anthropic/societal-impacts/multi-agent-governance.md) · The political economy of multi-agent governance
 - 2026-12-02 · [幸福感与 AI 使用：对约 2,000 名 Claude 用户的研究（摘要）](anthropic/societal-impacts/wellbeing-ai-use.md) · Wellbeing and AI use: A study of 2,000 Claude users
 - 2026-09-29 · [你希望 AI 为你做什么？](anthropic/societal-impacts/your-thoughts-on-ai.md) · What do you want from AI?
 - 2026-08-26 · [支持独立研究者研究人们如何使用 Claude](anthropic/societal-impacts/enabling-independent-research.md) · Enabling independent research on how people use Claude
@@ -246,6 +250,7 @@
 
 ## 科学（Science）
 
+- 2026-12-08 · [藏在公开数据中的新矮行星候选体（摘要）](anthropic/science/new-dwarf-planet-hidden-in-public-data.md) · A new dwarf planet, hidden in public data
 - 2026-11-17 · [Claude 解决黑洞物理中的两个开放问题](anthropic/science/claude-black-hole-physics.md) · Claude solves two open problems in the physics of black holes
 - 2026-11-09 · [用现实中的电子产品设计任务测试 Claude](anthropic/science/claude-electronics-design.md) · Testing Claude on real-world electronics design
 - 2026-11-06 · [教 AI 构建科学模型](anthropic/science/teaching-ai-to-build-scientific-models.md) · Teaching AI to build scientific models
